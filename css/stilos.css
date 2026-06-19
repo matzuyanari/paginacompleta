@@ -1,0 +1,440 @@
+/* CSS Document */
+*{
+	
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+body
+{
+	font-family:"Comic Sans MS", cursive;
+	font-size:20px;
+	}
+.contport, .contsobrenosotros2, .contclientes, .contservicio
+	{
+		padding:60px 0;
+		width:90%;
+		max-width:1000px;
+		margin:auto;
+		overflow:hidden;
+		}
+.titulo
+{
+	color:#FC3;
+	font-size:45px;
+	text-align:center;
+	margin-bottom:60px;
+}
+		
+/*  header o encabezado*/ /*para dar tonalidades de degradados en internet uigradients.com*/
+
+header
+{
+	
+	width:100%;
+	height:600px;
+	background:#A770EF;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right,hsla(340,95%,50%,.459), hsla(317,45%,52%,.6)), url(../img/portada.jpg.jpeg);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right,hsla(340,95%,50%,.2), hsla(217,45%,52%,.6)), url(../img/portada.jpg.jpeg); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+	background-size:cover; /*la imagen tom el tamaño del contenedor*/
+	
+	background-attachment:fixed; /*la imagen de fondo se mueve dentro del contenedor*/
+	
+	position:relative;
+}
+nav
+{
+	text-align:right;
+	padding:30px 50px 0 0;
+	
+}
+nav > a
+{
+	
+	color:#CF0;
+	font-weight:300;
+	text-decoration:none;
+	margin-right:10px;
+	font-size:30px;
+}
+	
+nav > a:hover
+
+{
+	text-decoration:underline;
+}
+.hola1
+{
+	position:absolute;
+	bottom:0;
+	width:100%;
+	}
+header . textoencab
+{
+	display:flex;
+	height:430px;
+	width:100%;
+	align-items:center;
+	justify-content:center;
+	flex-direction:column;
+	text-align:center;
+}
+.textoencab h1
+{
+	font-size:50px;
+	color:#FFF;
+}
+.textoencab h2
+{
+	font-size:30px;
+	font-weight:400;  /*grosor de la letra*/
+	color:#FFF;
+	}
+/*codigo de la seccion nuestro producto*/
+main .contsobrenosotros
+{
+	padding:30px 0 60px 0;
+	}
+
+.contsobrenosotros2
+{
+	display:flex;
+	justify-content:space-evenly;
+}
+.imagarriba
+{
+	width:48%;
+}
+.contsobrenosotros2 .conttextos
+{
+	width:48%;
+}
+.conttextos h3
+{ 
+margin-bottom:15px;
+}
+.conttextos h3 span
+{
+	background:#9FC;
+	color:#FFF;
+	font-size:16px;
+	border-radius:50%;
+	display:inline-block;
+	text-align:center;
+	width:30px;
+	height:30px;
+	padding:2px;
+	box-shadow:0 0 6px 0 rgba(0,0,0,.5);/*comando para sombra*/
+	margin:5px;
+}
+.conttextos p
+{
+	padding: 0px 0px 30px 15px;
+	font-weight:300;
+	text-align:justify;
+}
+/*codigo de galeria*/
+
+.portafolio
+{
+	background:#0C3;
+}
+.galeriaport
+{
+	display:flex;
+	justify-content:space-evenly;
+	flex-wrap:wrap;
+	}
+.imagenport
+{
+	width:24%;
+	margin-bottom:10px;
+	overflow:hidden;
+	position:relative;
+	cursor:pointer;
+	box-shadow:0 0 6px 0 rgba(0,0,0,.5);
+}
+.imagenport > img
+{
+	width:100%;
+	height:100%;
+	object-fit:cover;
+	display:block;
+	}
+.iconoencima
+{
+	position:absolute;
+	width:100%;
+	height:100%;
+	top:0;
+	background:hsla(270,100%,40%,0.7);
+	transition:transform .5s;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	flex-direction:column;
+	}
+.iconoencima img
+{
+	width:50px;
+	}
+.iconoencima p	
+{
+	color:#FFF;
+	}
+.imagenport:hover .iconoencima
+{
+	transform:scale(0); /*nos da el efecto aparecer y desaparecer*/
+	}
+/*código sección clientes*/
+.tarjetas
+{
+	display:flex;
+	justify-content:space-evenly; /*hacer que la imagen se alinie una tras otra*/ 
+}
+.tarjetas .tarjeta 
+{
+	background:#C69;
+	display:flex;
+	width:46%;
+	height:230px;
+	align-items:center;
+	justify-content:space-evenly;
+	border-radius:5px;
+	box-shadow:0 0 6px 0 rgba(0,0,0, .6);
+	}
+.tarjetas .tarjeta img
+{
+	width:100px;
+	height:100px;
+	object-fit:cover;
+	border:3px solid #FFF;
+	border-radius:50%;
+	display:block;
+	}
+.tarjetas .tarjeta > .conttextotarjeta
+{
+	width:60%;
+	color:#FFF;
+}
+.tarjetas .tarjeta > .conttextotarjeta p
+{
+	font-weight:300;
+	padding-top:5px;
+	text-align:justify;
+	}
+/* código de servicios*/
+.opservicio
+{
+	background:#0C3;
+	padding-bottom:30px;
+	}
+.serviciocont
+{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	}
+.servicioind
+{
+	width:28%;
+	text-align:center;
+	}
+.servicioind img
+{
+	width:90%;
+}
+.servicioind h3
+{
+	margin:10px 0;
+	
+	}
+.servicioind h3
+{
+	font-weight:300;
+	text-align:justify;
+}
+footer
+{
+	background:#3F0;
+	padding:60px 0 30px 0;
+	margin:auto;
+	overflow:hidden;
+	}
+.footercont
+{
+	display:flex;
+	width:100%;
+	justify-content:space-evenly;
+	margin:auto;
+	padding-bottom:50px;
+	border-bottom:1px solid #F00;
+	}
+.contfoo
+{
+	text-align:center;
+	}
+.contfoo h4
+{
+	color:#000;
+	border-bottom:3px solid #F00;
+	padding-bottom:5px;
+	margin-bottom:10px;
+	}
+.contfoo p
+{
+	color:#000;
+}
+.titulofinal
+{
+	 
+	text-align:center;
+	font-size:16px;
+	margin:20px 0 0 0;
+	color:#03C;	
+}
+
+@media screen and (max-width:900px)
+{
+header
+{
+	background-position:center; 
+}
+.contsobrenosotros2
+{
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	}
+	/*sobre nosotros..regresamos*/
+.contsobrenosotros2 .contextos
+{
+	width:90%;
+	}
+.imgarriba
+{
+	width:90%;
+	}
+/*galeria*/
+.imagenport
+{
+	width:50%; 
+}
+/*clientes*/
+.tarjetas
+{
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	}
+.tarjetas .tarjeta
+{
+	width:90%;
+	}
+.tarjetas .tarjeta:first-child
+{
+	margin-bottom:30px; 
+}
+/*servicios*/
+.contservicio
+{
+	justify-content:center;
+	flex-direction:column;
+	}
+.servicioind
+{
+	width:100%;
+	text-align:center;
+	}
+.servicioind:nth-child(1), .servicioind:nth-child(2)
+{
+	margin-bottom:60px;
+	}
+.servicioimg
+{
+	width::90%
+	}
+}
+@media screen and (max-width:700px)
+{
+nav
+{
+	text-align:center;
+	padding:30px 0 0 0;
+	}
+nav > a
+{
+	margin-right:5px;
+	}
+.textoencab h1
+{
+	font-size:30px;
+	}
+.textoencab h2
+{
+	font-size:20px;
+	}
+.imgarriba
+{
+	margin-bottom:60px;
+	width:99%;
+	}
+.contsobrenosotros2 .conttextos
+{
+	width:95%;
+	}
+	
+/*galerias*/
+.imagenport
+{
+	width:95%;
+}
+/*clientes*/
+.tarjetas
+{
+	justify-content:center;
+	flex-direction:column;
+	}
+.tarjetas .tarjeta
+{
+	height:450px;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	}
+.tarjetas .tarjeta img
+{
+	width:90px;
+	height:90px;
+	}
+	/*pie de pagina o footer*/
+.footercont
+{
+	flex-direction:column;
+	border:none;
+	}
+.footercont
+{
+	margin:20px;
+	text-align:center;
+}
+.footercont h4
+{
+	border-bottom:0px none;	|
+	}
+.footercont p
+{
+	color:#FFF;
+	border-bottom:1px solid #FFF;
+	padding-bottom:20px;
+	}
+.titulofinal
+{
+	font-size:20px;
+	color:#FFF;
+	}
+	
+
+
+}
